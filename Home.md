@@ -4,6 +4,8 @@ You have here the documentation for the **Cythan exoteric programming language**
 
 The Cythan machine have been a very great project, I build for the past 6 mouths.
 
+I made it with no really need or ambition : just for the challenge and because it sound fun to do.
+
 ## The differents section of the wiki
 ### Introduction
 1. [Origin of the idea](https://github.com/Discursif/Cythan/wiki/Origin-of-the-idea)
@@ -21,4 +23,4 @@ The Cythan machine have been a very great project, I build for the past 6 mouths
 ## A big thank you at
 * Nathan, whicht help me conceptualize and introduce me to the mathematical aspect of the Turing like machine.
 * All the beta tester
-* All the memeber of the <discursif/> studio 💯.
+* All the members my < discursif/> studio 💯. You are the best 👍
