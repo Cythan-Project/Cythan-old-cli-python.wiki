@@ -1,4 +1,4 @@
-**Main wiki page [here](https://github.com/Discursif/Cythan/wiki)**
+### **Main wiki page [here](https://github.com/Discursif/Cythan/wiki)**
 ### My medias
 [My Twitter](https://twitter.com/Cypooos)
 ### < Discursif />'s medias
