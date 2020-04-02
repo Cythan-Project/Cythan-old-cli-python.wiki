@@ -18,7 +18,6 @@ The Cythan machine have been a very great project, I build for the past 6 mouths
 4. The compiler
 ### Other
 1. History of the project
-2. My social medias
 ## A big thank you at
 * Nathan, whicht help me conceptualize and introduce me to the mathematical aspect of the Turing like machine.
 * All the beta tester
