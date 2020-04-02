@@ -7,7 +7,7 @@ The Cythan machine have been a very great project, I build for the past 6 mouths
 ## The differents section of the wiki
 ### Introduction
 1. Where does the idea come from ?
-2. How does it work ?
+2. [How does it work ?](https://github.com/Discursif/Cythan/wiki/How-does-it-work-%3F)
 ### Programming in Cythan
 1. Coding in Cythan
 2. Coding in BCL
