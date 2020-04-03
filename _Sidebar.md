@@ -1,6 +1,7 @@
 ### Introduction
 1. [Origin of the idea](https://github.com/Discursif/Cythan/wiki/Origin-of-the-idea)
 2. [How does it work ?](https://github.com/Discursif/Cythan/wiki/How-does-it-work-%3F)
+3. [Information and Architecture](https://github.com/Discursif/Cythan/wiki/Informations-and-architecture)
 ### Programming in Cythan
 1. [Using the Command Line](https://github.com/Discursif/Cythan/wiki/Using-the-Command-Line)
 2. [Coding in Cythan](https://github.com/Discursif/Cythan/wiki/Coding-in-Cythan)
