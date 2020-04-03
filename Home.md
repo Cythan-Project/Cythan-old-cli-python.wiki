@@ -10,7 +10,6 @@ I made it with no really need or ambition : just for the challenge and because i
 ### Introduction
 1. [Origin of the idea](https://github.com/Discursif/Cythan/wiki/Origin-of-the-idea)
 2. [How does it work ?](https://github.com/Discursif/Cythan/wiki/How-does-it-work-%3F)
-3. [Exemples](https://github.com/Discursif/Cythan/wiki/Exemples)
 ### Programming in Cythan
 1. [Using the Command Line](https://github.com/Discursif/Cythan/wiki/Using-the-Command-Line)
 2. [Coding in Cythan](https://github.com/Discursif/Cythan/wiki/Coding-in-Cythan)
@@ -21,7 +20,8 @@ I made it with no really need or ambition : just for the challenge and because i
 3. [The log system](https://github.com/Discursif/Cythan/wiki/The-log-system)
 4. [The compiler](https://github.com/Discursif/Cythan/wiki/The-compiler)
 ### Other
-1. History of the project
+1. [History of the project](https://github.com/Discursif/Cythan/wiki/History)
+2. [Exemples](https://github.com/Discursif/Cythan/wiki/Exemples)
 ## A big thank you at
 * Nathan, whicht help me conceptualize and introduce me to the mathematical aspect of the Turing like machine.
 * All the beta tester
