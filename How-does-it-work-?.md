@@ -22,3 +22,9 @@ The first cell (`0`) is the pointer cell:
 ### The negative memory cells
 
 Every negative memory cell is composed of one single integer.
+
+# The execution
+
+On the start of the machine, the code will be place in the positive cells. A Cythan code is composed such by a list of tuple.
+_Exemple :_ `1,1;-1,-2;-1,-4;13,9;13,10;16,1;14,-3;-2,10;-1,-2;-3,11;12,12;12,12;17,0;12,12;-1,-1;0,16;19,1;18,1;100,-1;999,-1` is an OR logic gate.
+
