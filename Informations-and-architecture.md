@@ -18,4 +18,4 @@ The core folder contain also a 'com' folder, whitch is where the logger is.
 
 On execution, you have a terminal that open. The terminal is a way to talk to all the differents file by using commands.
 
-For more information about the terminal, you can follow the tutoriel [here](https://github.com/Discursif/Cythan/wiki/Command-line)
+For more information about the terminal, you can follow the tutoriel [here](https://github.com/Discursif/Cythan/wiki/Using-the-Command-Line)
