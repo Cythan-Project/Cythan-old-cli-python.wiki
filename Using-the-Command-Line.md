@@ -58,17 +58,29 @@ The syntax is `debug <MACHINE_NAME> | aliases=db`, it have aliases `db`
 * debug <MACHINE_NAME> will show information about a machine: the module attched to it, basic active data and breakpoints.
 
 ### Break
+The syntax is `break <MACHINE_NAME> <VALUE> <MEMORY_POSITION> [0|1]`, it have aliases `b` and `breakpoint`
+* `break <MACHINE_NAME> <VALUE> <MEMORY_POSITION> [0|1]` will setup a breakpoint for the machine <MACHINE_NAME> at the position <MEMORY_POSITION> if this memory is equal to <VALUE>. A breakpoint will stop the current execution if the condition is met, allowing you to debug the current state of the machine.
+* If the <MEMORY_POSITION> is positive, you need to say if it is the first integer of the second one ([0|1])
+* If the <MEMORY_POSITION> is negative, it will automatically set it up for the first one (since there are not second one)
 
 ### list
+The syntax is `list (machine|program)`
+* `list machine` list all the loaded machine, ready to use
+* `list program` list all the program in the /program folder
+
 
 ## Cythan Manipulation
 
 ### load
-The syntax is `logs (read [<COUNT>|last]|setlevel [NAME])`, it have aliases `log` (whitout 's' !)
-* `logs read <COUNT>` allow you to read the <COUNT> last logs of the system.
-
+The syntax is `load <fileName>`, it have aliases `l`
+* `load <fileName>` create a cythan machine called like the filename (without the extension). The machine will have the positive data store in the file. The file must be in the /programs folder, and should not have the extension '.cyt'.
 
 ### compiler
+The syntax is `compiler (compile <input_path> [output_name]|configure (reset|<element> <character>))`, it have alises `c`
+* `compiler compile <input_path> [output_name]` will compile a file written in BCL from the <input_path> into Cythan Language. The outputed file will be in `/program/<output_name>.cyt` . If no output_name is chossen, it will keep thge same name as the input file.
+* `compiler configure reset` Will reset the compiler settings to default.
+* `compiler configure <element> <character>` will set the differents character mapping to others syntax element. You can change (immediatly follow by the configured character): basicBackLine; basicSeperator, variableEntry{ variableEnd} fonctionArgEntry( fonctionArgEnd) actualPos~ definition= comment# mark: moduleStart[ moduleEnd]
 
 ### next
 The syntax is `next <MACHINE_NAME> [INT]`, it have aliases `n`
+* `next <MACHINE_NAME> [INT]` allow you to execute the machine called <MACHINE_NAME> for INT iteration. If you have INT = none, the machine will execute one. You can't execute forever, in case of infinite loop.
