@@ -4,7 +4,7 @@ This programming language does not have pre-made function. It only give you tool
 
 # Syntax 
 
-BCL is composed of a sequence of element splitted by the `;` character _(can be configurable throt the `compiler configure` command)_.=
+BCL is composed of a sequence of element splitted by the `;` character _(can be configurable throt the `compiler configure` command)_.
 A element can either be some cythan code like `5,-9` or a BCL functionnality.
 
 Compiler isn't affected by linebreak or space. You can put space everywhere, whitout constraint. 
@@ -41,7 +41,7 @@ The supported instruction are all python basic suported instructions (we eval th
 
 There are tools to get your code more accesible to everyone. Commentatry is a great help, try commenting at your best your code !
 
-You define commentary by using '`#`'.
+You define commentary by using '`#`' before and after the text. This will be ignore by the compiler and allow you to comment your code.
 
 # Exemple
 
