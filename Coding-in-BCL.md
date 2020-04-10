@@ -39,7 +39,9 @@ The supported instruction are all python basic suported instructions (we eval th
 
 ### Other
 
-There are tools to get your code more accesible to everyone. COmmentatry is a great help, try commenting at your best your code !
+There are tools to get your code more accesible to everyone. Commentatry is a great help, try commenting at your best your code !
+
+You define commentary by using '`#`'.
 
 # Exemple
 
