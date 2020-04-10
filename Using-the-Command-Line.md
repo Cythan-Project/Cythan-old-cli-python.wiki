@@ -17,7 +17,7 @@ It will split the string of command by every `;` (if it isn't in the middle of a
 
 The list of commands are:
 * next: advance a Cythan machine by X
-* debug: show general information about the sytem / a machine
+* debug: show general information about a machine
 * list: list the programs / machines.
 * break: add a breakpoint for debugging.
 * compiler: allow to compile BCL (Basic Cythan Language) into Cythan binary
@@ -54,6 +54,8 @@ The syntax is `logs (read [<COUNT>|last]|setlevel [NAME])`, it have aliases `log
 * `logs setlevel [NAME]` allow you to print on the command line some logs. The 'NAME' can be WARNING, ERROR, DEBUG, INFO, TEST. You can type 'ALL' to print all logs, and custom type are allowed. Type `logs setlevel` to reset to none.
 
 ### Debug
+The syntax is `debug <MACHINE_NAME> | aliases=db`, it have aliases `db`
+* debug <MACHINE_NAME> will show information about a machine: the module attched to it, basic active data and breakpoints.
 
 ### Break
 
@@ -69,3 +71,4 @@ The syntax is `logs (read [<COUNT>|last]|setlevel [NAME])`, it have aliases `log
 ### compiler
 
 ### next
+The syntax is `next <MACHINE_NAME> [INT]`, it have aliases `n`
