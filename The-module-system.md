@@ -1,1 +1,1 @@
-# WIP
+The module system is not yet implemented.
